@@ -1,0 +1,27 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "A CLI expense tracker application",
+  "main": "dist/index.js",
+  "bin": {
+    "expense-tracker": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "link": "npm run build && npm link"
+  },
+  "keywords": [
+    "expense",
+    "tracker",
+    "cli"
+  ],
+  "author": "Abdulazeez Olalere",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
